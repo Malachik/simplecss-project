@@ -68,13 +68,14 @@ simplecss-project/
    ```bash
    git clone https://github.com/Malachik/simplecss-project.git
    ```
-
+<img width="3456" height="4328" alt="image" src="https://github.com/user-attachments/assets/c4454698-29b9-4bf3-956b-bea15e65bdf0" />
 2. Open the project folder.
 
 3. Double-click `index.html`
    or open it in your browser.
 
----
+
+
 
 ## 📚 Learning Goals
 
